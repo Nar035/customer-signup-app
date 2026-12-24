@@ -3,7 +3,15 @@ A small Streamlit project for a shop owner. Customers sign up and opt in to offe
 
 Files
 • signup_app.py – the customer signup page. It collects name, email, phone (optional), interests (Gold, Diamond, Silver, Wedding collection) and a consent checkbox, then adds a row to the customers Google Sheet with the signup date.
+
+
+<img width="1359" height="622" alt="image" src="https://github.com/user-attachments/assets/0f660909-a622-4cf5-976a-ec2d05220669" />
+
 • offer_app.py – the owner’s page. It reads the sheet, keeps only customers who said yes to consent, and can filter by interest. It shows how many will receive the offer and a preview, then emails everyone after the owner ticks a confirmation box and clicks Send offer.
+
+
+<img width="1023" height="640" alt="image" src="https://github.com/user-attachments/assets/af2033af-2200-46c8-b9d8-02146f0fffe5" />
+
 
 Requirements
 • Python 3.9 or newer
